@@ -1,6 +1,6 @@
 | 品名 | SKU | 數量 |
 |--------|---------|---------|
-| NodeMCU v2 | 113990105  | 2 pcs |
+| NodeMCU v2 | 113990105  | 2 |
 | Grove - LED Strip Driver      | 105020002 | 2 |
 | Grove - I2C Motor Driver      | 105020001 | 2 |
 | Crazyflie 2.0 - Spare 7x16 mm coreless DC motor with connector   | 316030060 | 4 |
